@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 32" width="840" height="32" role="img" aria-label="Pink ribbon divider">
+  <defs>
+    <linearGradient id="lineLeft" gradientUnits="userSpaceOnUse" x1="20" y1="16" x2="372" y2="16">
+      <stop offset="0%" stop-color="#E4A8CA" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#E4A8CA" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FF7EB6" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="lineRight" gradientUnits="userSpaceOnUse" x1="468" y1="16" x2="820" y2="16">
+      <stop offset="0%" stop-color="#FF7EB6" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#E4A8CA" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#E4A8CA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5C2E7"/>
+      <stop offset="100%" stop-color="#FF7EB6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left & Right Gradient Bars -->
+  <rect x="20" y="15.25" width="352" height="1.5" rx="0.75" fill="url(#lineLeft)"/>
+  <rect x="468" y="15.25" width="352" height="1.5" rx="0.75" fill="url(#lineRight)"/>
+
+  <!-- Flanking Sparkles -->
+  <path d="M 388 11 L 389.2 14.8 L 393 16 L 389.2 17.2 L 388 21 L 386.8 17.2 L 383 16 L 386.8 14.8 Z" fill="#F5C2E7" fill-opacity="0.9"/>
+  <path d="M 452 11 L 453.2 14.8 L 457 16 L 453.2 17.2 L 452 21 L 450.8 17.2 L 447 16 L 450.8 14.8 Z" fill="#F5C2E7" fill-opacity="0.9"/>
+
+  <!-- Centered Mini Mizuki Ribbon Bow -->
+  <g transform="translate(420, 16)">
+    <path d="M -2 2 C -6 8, -9 12, -10 14 L -5 12 L -2 15 C -1 10, -1 6, -1 3 Z" fill="#E4A8CA" fill-opacity="0.85"/>
+    <path d="M 2 2 C 6 8, 9 12, 10 14 L 5 12 L 2 15 C 1 10, 1 6, 1 3 Z" fill="#E4A8CA" fill-opacity="0.85"/>
+    <path d="M -2 0 C -8 -9, -20 -9, -19 0 C -18 7, -8 7, -2 2 Z" fill="url(#bowGrad)"/>
+    <path d="M 2 0 C 8 -9, 20 -9, 19 0 C 18 7, 8 7, 2 2 Z" fill="url(#bowGrad)"/>
+    <rect x="-3.5" y="-3" width="7" height="7" rx="3" fill="#FF7EB6"/>
+  </g>
+</svg>

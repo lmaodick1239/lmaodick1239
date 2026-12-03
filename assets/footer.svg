@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 110" width="840" height="110" role="img" aria-label="可愛就是正義 — see you at 25:00">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16111F"/>
+      <stop offset="50%" stop-color="#1E152C"/>
+      <stop offset="100%" stop-color="#16111F"/>
+    </linearGradient>
+    <linearGradient id="wavePink" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B89CE6" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#E4A8CA" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FF7EB6" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="waveRose" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF7EB6" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#F5C2E7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#B89CE6" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="2" y="2" width="836" height="106" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans CJK HK", "PingFang HK", sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    @keyframes drift1 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-28px); }
+    }
+    @keyframes drift2 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(24px); }
+    }
+    @keyframes starGlow {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.25; }
+    }
+    .w1 { animation: drift1 7s ease-in-out infinite; }
+    .w2 { animation: drift2 9s ease-in-out infinite; }
+    .s1 { animation: starGlow 3.1s ease-in-out infinite; }
+    .s2 { animation: starGlow 2.6s ease-in-out 0.9s infinite; }
+    .s3 { animation: starGlow 3.4s ease-in-out 1.5s infinite; }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="2" y="2" width="836" height="106" rx="16" fill="url(#footerBg)"/>
+
+    <!-- Animated Layered Waves -->
+    <path class="w1" d="M -40 76 C 120 48, 280 102, 460 72 C 620 46, 740 94, 900 68 L 900 116 L -40 116 Z" fill="url(#wavePink)"/>
+    <path class="w2" d="M -40 86 C 160 66, 320 108, 500 84 C 660 64, 770 100, 900 80 L 900 116 L -40 116 Z" fill="url(#waveRose)"/>
+
+    <!-- Twinkling Stars -->
+    <path class="s1" d="M 118 28 L 119.5 32.5 L 124 34 L 119.5 35.5 L 118 40 L 116.5 35.5 L 112 34 L 116.5 32.5 Z" fill="#F5C2E7"/>
+    <path class="s2" d="M 724 24 L 725.5 28.5 L 730 30 L 725.5 31.5 L 724 36 L 722.5 31.5 L 718 30 L 722.5 28.5 Z" fill="#FF7EB6"/>
+    <path class="s3" d="M 218 44 L 219 47 L 222 48 L 219 49 L 218 52 L 217 49 L 214 48 L 217 47 Z" fill="#B89CE6"/>
+    <path class="s1" d="M 626 42 L 627 45 L 630 46 L 627 47 L 626 50 L 625 47 L 622 46 L 625 45 Z" fill="#E4A8CA"/>
+
+    <!-- Sign-off Copy -->
+    <text x="420" y="48" text-anchor="middle" class="sans" font-size="16" font-weight="700" letter-spacing="1.4" fill="#F5C2E7">✦  可愛就是正義  ✦</text>
+    <text x="420" y="73" text-anchor="middle" class="mono" font-size="12" letter-spacing="1.2" fill="#BFAAC9">see you at 25:00  ·  25時、ナイトコードで。</text>
+  </g>
+
+  <rect x="2" y="2" width="836" height="106" rx="16" fill="none" stroke="#3B284D" stroke-width="1.5"/>
+</svg>
