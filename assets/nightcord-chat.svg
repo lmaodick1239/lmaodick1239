@@ -1,53 +1,188 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 556" width="840" height="556" role="img" aria-label="Chat feed #about-miyuki. Message 1: code is Python and C#; creative is cosplay and photography; playing Project SEKAI, maimai, CHUNITHM. Message 2: oshi is Akiyama Mizuki and 25-ji, Nightcord de.; voices VOCALOID, Kasane Teto, KAFU. Message 3: みずえな is REAL!!">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 496" width="840" height="496" role="img" aria-label="Nightcord window #about-miyuki. Code: Python, C#. Creative: Cosplay, Cos Photography. Oshi: Akiyama Mizuki, 25-ji Nightcord de. Voices: VOCALOID, Kasane Teto, KAFU. みずえな is REAL!!">
   <defs>
     <linearGradient id="gWing" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFC2DD"/><stop offset="0.6" stop-color="#FF8FC0"/><stop offset="1" stop-color="#C9A7FF"/>
-    </linearGradient>
-    <linearGradient id="gBow" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFC2DD"/><stop offset="1" stop-color="#FF5FA2"/>
+      <stop offset="0" stop-color="#FFD0E6"/><stop offset="0.55" stop-color="#FF8FC0"/><stop offset="1" stop-color="#C9A7FF"/>
     </linearGradient>
     <g id="wingR">
-      <path d="M0,-1 C6,-22 32,-32 38,-14 C41,-3 22,6 0,0 Z" fill="url(#gWing)" stroke="#FFF0F7" stroke-opacity="0.7" stroke-width="1"/>
-      <path d="M0,2 C16,4 30,16 22,28 C15,35 4,18 0,3 Z" fill="url(#gWing)" fill-opacity="0.85" stroke="#FFF0F7" stroke-opacity="0.7" stroke-width="1"/>
-      <circle cx="24" cy="-12" r="4" fill="#FFF0F7" fill-opacity="0.6"/>
-      <circle cx="15" cy="17" r="2.6" fill="#FFF0F7" fill-opacity="0.55"/>
+      <path d="M0,-1 C6,-22 32,-32 38,-14 C41,-3 22,6 0,0 Z" fill="url(#gWing)" stroke="#FFF3F8" stroke-opacity="0.78" stroke-width="1"/>
+      <path d="M0,2 C16,4 30,16 22,28 C15,35 4,18 0,3 Z" fill="url(#gWing)" fill-opacity="0.88" stroke="#FFF3F8" stroke-opacity="0.78" stroke-width="1"/>
+      <circle cx="24" cy="-12" r="3.8" fill="#FFF3F8" fill-opacity="0.65"/>
+      <circle cx="15" cy="17" r="2.4" fill="#FFF3F8" fill-opacity="0.58"/>
     </g>
     <g id="bfly">
       <use href="#wingR"/><use href="#wingR" transform="scale(-1,1)"/>
-      <ellipse cx="0" cy="6" rx="2.4" ry="13" fill="#FFF0F7"/>
-      <path d="M-1,-7 C-5,-16 -9,-18 -11,-17 M1,-7 C5,-16 9,-18 11,-17" fill="none" stroke="#FFF0F7" stroke-width="1.2" stroke-linecap="round"/>
-    </g>
-    <g id="bow">
-      <path d="M0,0 C-10,-17 -36,-19 -36,-4 C-36,11 -10,13 0,0 Z" fill="url(#gBow)" stroke="#FFF0F7" stroke-opacity="0.8" stroke-width="1.2"/>
-      <path d="M0,0 C10,-17 36,-19 36,-4 C36,11 10,13 0,0 Z" fill="url(#gBow)" stroke="#FFF0F7" stroke-opacity="0.8" stroke-width="1.2"/>
-      <path d="M-2,4 L-14,26 L-6,22 L-1,30 Z M2,4 L14,26 L6,22 L1,30 Z" fill="#FF5FA2" stroke="#FFF0F7" stroke-opacity="0.8" stroke-width="1"/>
-      <circle cx="0" cy="0" r="5" fill="#FF5FA2" stroke="#FFF0F7" stroke-width="1.2"/>
+      <ellipse cx="0" cy="6" rx="2.3" ry="12.5" fill="#FFF3F8"/>
+      <path d="M-1,-7 C-5,-16 -9,-18 -11,-17 M1,-7 C5,-16 9,-18 11,-17" fill="none" stroke="#FFF3F8" stroke-width="1.2" stroke-linecap="round"/>
     </g>
     <path id="heart" d="M0,6 C-12,-4 -15,-14 -8,-18 C-4,-20 0,-16 0,-13 C0,-16 4,-20 8,-18 C15,-14 12,-4 0,6 Z"/>
     <path id="spark" d="M0,-10 Q1.5,-1.5 10,0 Q1.5,1.5 0,10 Q-1.5,1.5 -10,0 Q-1.5,-1.5 0,-10 Z"/>
-
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A1038"/><stop offset="1" stop-color="#43194F"/></linearGradient>
-    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7B2470"/><stop offset="1" stop-color="#B8337C"/></linearGradient>
-    <linearGradient id="pillhot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF5FA2"/><stop offset="1" stop-color="#C9A7FF"/></linearGradient>
-    <clipPath id="clip"><rect x="1.5" y="1.5" width="837" height="553" rx="18"/></clipPath>
-    <clipPath id="pfp"><circle r="19"/></clipPath>
-    <g id="ava"><image x="-19" y="-19" width="38" height="38" href="data:image/jpeg;base64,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" clip-path="url(#pfp)" preserveAspectRatio="xMidYMid slice"/>
-      <circle r="19" fill="none" stroke="#FF8FC0" stroke-width="2"/></g></defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#240D33"/><stop offset="1" stop-color="#3C164A"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6B2067"/><stop offset="1" stop-color="#A62F76"/>
+    </linearGradient>
+    <linearGradient id="mizuenaStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF5FA2"/><stop offset="1" stop-color="#C9A7FF"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1.5" y="1.5" width="837" height="493" rx="18"/></clipPath>
+    <clipPath id="pfp"><circle r="18"/></clipPath>
+    <g id="ava">
+      <image x="-18" y="-18" width="36" height="36" href="data:image/jpeg;base64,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" clip-path="url(#pfp)" preserveAspectRatio="xMidYMid slice"/>
+      <circle r="18" fill="none" stroke="#FF8FC0" stroke-width="1.8"/>
+    </g>
+  </defs>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans CJK HK", "Noto Sans CJK JP", "PingFang HK", sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-
-    @keyframes flap { 0%,100% { transform: scaleX(1); } 50% { transform: scaleX(0.55); } }
-    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
-    @keyframes twinkle { 0%,100% { opacity: 0.95; } 50% { opacity: 0.25; } }
-    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
-    .flap { animation: flap 2.6s ease-in-out infinite; }
-    .bob { animation: bob 5s ease-in-out infinite; }
-    .tw { animation: twinkle 3s ease-in-out infinite; }
-    .tw2 { animation: twinkle 3.7s ease-in-out 1.1s infinite; }
-    .tw3 { animation: twinkle 2.6s ease-in-out 0.5s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.38; } }
     .pulse { animation: pulse 2.2s ease-in-out infinite; }
-</style>
-<g clip-path="url(#clip)"><rect width="840" height="556" fill="url(#bg)"/><text x="822" y="520" text-anchor="end" class="mono" font-size="90" font-weight="800" fill="none" stroke="#FFE3F0" stroke-opacity="0.07" stroke-width="2">25:00</text><rect width="840" height="46" fill="url(#head)"/><text x="22" y="30" class="mono" font-size="16" font-weight="800" fill="#FFE3F0">#</text><text x="38" y="30" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">about-miyuki</text><line x1="144" y1="14" x2="144" y2="32" stroke="#FFC2DD" stroke-opacity="0.6" stroke-width="1.2"/><text x="158" y="29" class="sans" font-size="12.5" fill="#FFE3F0">code · cosplay · photography · PJSK</text><rect x="700" y="12" width="120" height="24" rx="12" fill="#2A1038" fill-opacity="0.55" stroke="#FFC2DD" stroke-opacity="0.8"/><circle cx="716" cy="24" r="4" fill="#FF5FA2" class="pulse"/><text x="728" y="28.5" class="mono" font-size="11.5" font-weight="700" fill="#FFE3F0">25:00 · live</text><g transform="translate(672,24) rotate(-10) scale(0.42)"><g class=""><use href="#bfly" class="flap"/></g></g><use href="#ava" transform="translate(46,74)"/><text x="78" y="80" class="sans" font-size="14.5" font-weight="800" fill="#FFC2DD">Miyuki</text><rect x="138.72000000000003" y="65" width="71" height="18" rx="9.0" fill="#C9A7FF" fill-opacity="0.14" stroke="#C9A7FF" stroke-opacity="0.85" stroke-width="1"/><text x="174" y="78.0" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#E6D6FF">she/they</text><text x="220" y="80" class="mono" font-size="11.5" fill="#D9BEE8">Today at 25:01</text><text x="78" y="102" class="sans" font-size="13.5" fill="#FFF0F7">what I'm usually up to when I'm not procrastinating:</text><rect x="78" y="114" width="736" height="110" rx="12" fill="#FFFFFF" fill-opacity="0.07" stroke="#8A4A9E"/><rect x="78" y="114" width="5" height="110" rx="2.5" fill="#FF8FC0"/><text x="98" y="139" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#D3E8FF">CODE</text><rect x="196" y="124" width="67" height="24" rx="12.0" fill="#9CCBFF" fill-opacity="0.14" stroke="#9CCBFF" stroke-opacity="0.85" stroke-width="1"/><text x="230" y="140.3" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#D3E8FF">Python</text><rect x="271.2" y="124" width="38" height="24" rx="12.0" fill="#9CCBFF" fill-opacity="0.14" stroke="#9CCBFF" stroke-opacity="0.85" stroke-width="1"/><text x="290" y="140.3" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#D3E8FF">C#</text><text x="98" y="171" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#FFC2DD">CREATIVE</text><rect x="196" y="156" width="71" height="24" rx="12.0" fill="#FF8FC0" fill-opacity="0.14" stroke="#FF8FC0" stroke-opacity="0.85" stroke-width="1"/><text x="232" y="172.3" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFC2DD">Cosplay</text><rect x="275.03999999999996" y="156" width="98" height="24" rx="12.0" fill="#FF8FC0" fill-opacity="0.14" stroke="#FF8FC0" stroke-opacity="0.85" stroke-width="1"/><text x="324" y="172.3" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFC2DD">Photography</text><text x="98" y="203" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#E6D6FF">PLAYING</text><rect x="196" y="188" width="111" height="24" rx="12.0" fill="#C9A7FF" fill-opacity="0.14" stroke="#C9A7FF" stroke-opacity="0.85" stroke-width="1"/><text x="252" y="204.3" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6D6FF">Project SEKAI</text><rect x="315.36" y="188" width="64" height="24" rx="12.0" fill="#C9A7FF" fill-opacity="0.14" stroke="#C9A7FF" stroke-opacity="0.85" stroke-width="1"/><text x="348" y="204.3" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6D6FF">maimai</text><rect x="387.68" y="188" width="78" height="24" rx="12.0" fill="#C9A7FF" fill-opacity="0.14" stroke="#C9A7FF" stroke-opacity="0.85" stroke-width="1"/><text x="427" y="204.3" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6D6FF">CHUNITHM</text><use href="#ava" transform="translate(46,256)"/><text x="78" y="262" class="sans" font-size="14.5" font-weight="800" fill="#FFC2DD">Miyuki</text><text x="139" y="262" class="mono" font-size="11.5" fill="#D9BEE8">Today at 25:02</text><text x="78" y="284" class="sans" font-size="13.5" fill="#FFF0F7">obligatory oshi corner, ehe :P</text><rect x="78" y="296" width="736" height="78" rx="12" fill="#FFFFFF" fill-opacity="0.07" stroke="#8A4A9E"/><rect x="78" y="296" width="5" height="78" rx="2.5" fill="#FF5FA2"/><text x="98" y="320" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#FFE3F0">OSHI</text><rect x="196" y="305" width="132" height="24" rx="12.0" fill="#FF5FA2" fill-opacity="0.28" stroke="#FF5FA2" stroke-opacity="0.85" stroke-width="1"/><text x="262" y="321.3" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFE3F0">♡ Akiyama Mizuki</text><rect x="335.52" y="305" width="158" height="24" rx="12.0" fill="#C9A7FF" fill-opacity="0.14" stroke="#C9A7FF" stroke-opacity="0.85" stroke-width="1"/><text x="415" y="321.3" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#E6D6FF">25-ji, Nightcord de.</text><text x="98" y="353" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#D3E8FF">VOICES</text><rect x="196" y="338" width="78" height="24" rx="12.0" fill="#9CCBFF" fill-opacity="0.14" stroke="#9CCBFF" stroke-opacity="0.85" stroke-width="1"/><text x="235" y="354.3" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#D3E8FF">VOCALOID</text><rect x="281.76" y="338" width="98" height="24" rx="12.0" fill="#FF8FC0" fill-opacity="0.14" stroke="#FF8FC0" stroke-opacity="0.85" stroke-width="1"/><text x="331" y="354.3" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFC2DD">Kasane Teto</text><rect x="387.68" y="338" width="51" height="24" rx="12.0" fill="#FF8FC0" fill-opacity="0.14" stroke="#FF8FC0" stroke-opacity="0.85" stroke-width="1"/><text x="413" y="354.3" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFC2DD">KAFU</text><use href="#ava" transform="translate(46,406)"/><text x="78" y="412" class="sans" font-size="14.5" font-weight="800" fill="#FFC2DD">Miyuki</text><text x="139" y="412" class="mono" font-size="11.5" fill="#D9BEE8">Today at 25:03</text><rect x="78" y="424" width="218" height="34" rx="17" fill="url(#pillhot)"/><text x="195" y="446" text-anchor="middle" class="sans" font-size="15" font-weight="800" fill="#2A1038">みずえな is REAL!!</text><g transform="translate(100,441) rotate(-12) scale(0.5)"><g class=""><use href="#bfly" class="flap"/></g></g><g transform="translate(316.00000000000006,445) rotate(8) scale(0.8)"><use href="#heart" fill="#FF5FA2" fill-opacity="1" class="tw"/></g><g transform="translate(340.00000000000006,436) scale(0.6)"><use href="#spark" fill="#FFE3F0" fill-opacity="1" class="tw2"/></g><rect x="78" y="468" width="58" height="24" rx="12" fill="#FF8FC0" fill-opacity="0.16" stroke="#FF8FC0" stroke-opacity="0.85"/><g transform="translate(94,483) rotate(0) scale(0.55)"><use href="#heart" fill="#FF8FC0" fill-opacity="1" class=""/></g><text x="108" y="484" class="mono" font-size="12" font-weight="700" fill="#FFC2DD">25</text><rect x="144" y="468" width="58" height="24" rx="12" fill="#C9A7FF" fill-opacity="0.16" stroke="#C9A7FF" stroke-opacity="0.85"/><g transform="translate(160,480) rotate(0) scale(0.3)"><g class=""><use href="#bfly" class="flap"/></g></g><text x="174" y="484" class="mono" font-size="12" font-weight="700" fill="#E6D6FF">00</text><rect x="22" y="506" width="796" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.09" stroke="#8A4A9E"/><text x="44" y="526" class="sans" font-size="13" fill="#D9BEE8">Message #about-miyuki, say hi at 25:00</text><g transform="translate(790,524) rotate(0) scale(0.6)"><use href="#heart" fill="#FF8FC0" fill-opacity="1" class=""/></g><g transform="translate(766,522) scale(0.6)"><use href="#spark" fill="#FFE3F0" fill-opacity="0.9" class="tw"/></g></g><rect x="1.5" y="1.5" width="837" height="553" rx="18" fill="none" stroke="#8A4A9E" stroke-width="2"/>
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="840" height="496" fill="url(#bg)"/>
+
+    <!-- Left Nightcord Channel Sidebar (x: 0..186) -->
+    <rect x="0" y="44" width="186" height="452" fill="#1A0826"/>
+    <line x1="186" y1="44" x2="186" y2="496" stroke="#6E3585" stroke-opacity="0.7" stroke-width="1"/>
+
+    <!-- Top Window Bar (h: 44) -->
+    <rect width="840" height="44" fill="url(#head)"/>
+    <line x1="186" y1="10" x2="186" y2="34" stroke="#FFC6E0" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- Sidebar Server Header -->
+    <text x="18" y="27" class="sans" font-size="13.5" font-weight="800" fill="#FFF3F8">Empty SEKAI</text>
+    <text x="170" y="26.5" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FFD0E6">25:00</text>
+
+    <!-- Main Channel Header (vertically centered at y=22) -->
+    <text x="206" y="27.5" class="mono" font-size="16" font-weight="800" fill="#FFD0E6">#</text>
+    <text x="222" y="27" class="sans" font-size="14.5" font-weight="800" fill="#FFFFFF">about-miyuki</text>
+    <line x1="330" y1="13" x2="330" y2="31" stroke="#FFC6E0" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="344" y="26.5" class="sans" font-size="12.5" fill="#FFE6F2">craft · oshi · voices</text>
+
+    <!-- Live pill -->
+    <rect x="702" y="10" width="120" height="24" rx="12" fill="#240D33" fill-opacity="0.62" stroke="#FFC6E0" stroke-opacity="0.8"/>
+    <circle cx="718" cy="22" r="4" fill="#FF5FA2" class="pulse"/>
+    <text x="730" y="26" class="mono" font-size="11.5" font-weight="700" fill="#FFF3F8">25:00 · live</text>
+
+    <!-- Sidebar Content: Text Channels -->
+    <text x="16" y="72" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#C6A4D9">TEXT CHANNELS</text>
+
+    <!-- Active channel -->
+    <rect x="10" y="82" width="166" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.11"/>
+    <rect x="10" y="88" width="3" height="18" rx="1.5" fill="#FF5FA2"/>
+    <text x="22" y="101.5" class="mono" font-size="13" font-weight="700" fill="#FF9BC8">#</text>
+    <text x="36" y="101" class="sans" font-size="13" font-weight="700" fill="#FFF3F8">about-miyuki</text>
+
+    <!-- Inactive channels -->
+    <text x="22" y="131.5" class="mono" font-size="13" font-weight="600" fill="#A682BC">#</text>
+    <text x="36" y="131" class="sans" font-size="12.5" font-weight="500" fill="#DFC3EB">oshi-corner</text>
+
+    <text x="22" y="159.5" class="mono" font-size="13" font-weight="600" fill="#A682BC">#</text>
+    <text x="36" y="159" class="sans" font-size="12.5" font-weight="500" fill="#DFC3EB">arcade-log</text>
+
+    <text x="22" y="187.5" class="mono" font-size="13" font-weight="600" fill="#A682BC">#</text>
+    <text x="36" y="187" class="sans" font-size="12.5" font-weight="500" fill="#DFC3EB">code-lab</text>
+
+    <line x1="16" y1="210" x2="170" y2="210" stroke="#6E3585" stroke-opacity="0.55" stroke-width="1"/>
+
+    <!-- Sidebar Content: Voice Channel -->
+    <text x="16" y="234" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#C6A4D9">VOICE · 25:00</text>
+    <g transform="translate(24,255)" fill="none" stroke="#C9A7FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-5,-2 H-2 L2,-5 V5 L-2,2 H-5 Z"/>
+      <path d="M5,-3 A4,4 0 0,1 5,3"/>
+    </g>
+    <text x="38" y="259" class="sans" font-size="12.5" font-weight="600" fill="#EFE0F7">Nightcord Call</text>
+
+    <!-- Connected user in voice -->
+    <rect x="14" y="272" width="158" height="36" rx="10" fill="#FFFFFF" fill-opacity="0.06" stroke="#6E3585" stroke-opacity="0.55"/>
+    <use href="#ava" transform="translate(32,290) scale(0.62)"/>
+    <circle cx="40" cy="298" r="3.5" fill="#FF5FA2" stroke="#1A0826" stroke-width="1.5"/>
+    <text x="51" y="288" class="sans" font-size="12.5" font-weight="700" fill="#FFF3F8">Miyuki</text>
+    <text x="51" y="301.5" class="mono" font-size="10.5" fill="#DFC3EB">in call · live</text>
+
+    <!-- Sidebar bottom emblem -->
+    <g transform="translate(93,430) scale(0.75)"><use href="#bfly"/></g>
+    <text x="93" y="470" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#C6A4D9">N25 · NIGHTCORD</text>
+
+    <!-- Subtle watermark safely inside main chat open corner -->
+    <text x="814" y="428" text-anchor="end" class="mono" font-size="76" font-weight="800" fill="none" stroke="#FFE3F0" stroke-opacity="0.055" stroke-width="2">25:00</text>
+
+    <!-- MESSAGE 1 (25:01) -->
+    <use href="#ava" transform="translate(226,78)"/>
+    <text x="256" y="76" class="sans" font-size="14.5" font-weight="800" fill="#FFC6E0">Miyuki</text>
+    <rect x="314" y="62" width="70" height="18" rx="9" fill="#C9A7FF" fill-opacity="0.16" stroke="#C9A7FF" stroke-opacity="0.82"/>
+    <text x="349" y="74.8" text-anchor="middle" class="mono" font-size="10.8" font-weight="600" fill="#ECE0FF">she/they</text>
+    <text x="394" y="76" class="mono" font-size="11.5" fill="#DFC3EB">Today at 25:01</text>
+    <text x="256" y="98" class="sans" font-size="13.5" fill="#FFF3F8">what I make when I'm not queuing another song:</text>
+
+    <!-- Compact Embed 1 (w: 554, zero hollow void, inset left bar) -->
+    <rect x="256" y="110" width="554" height="80" rx="12" fill="#FFFFFF" fill-opacity="0.065" stroke="#7E3E94"/>
+    <rect x="262" y="117" width="3.5" height="66" rx="1.75" fill="#FF9BC8"/>
+    <text x="278" y="137.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#C7E4FF">CODE</text>
+    <rect x="368" y="121" width="70" height="24" rx="12" fill="#8FC7FF" fill-opacity="0.14" stroke="#8FC7FF" stroke-opacity="0.82" stroke-width="1"/>
+    <text x="403.0" y="137.2" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#D8ECFF">Python</text>
+    <rect x="446" y="121" width="44" height="24" rx="12" fill="#8FC7FF" fill-opacity="0.14" stroke="#8FC7FF" stroke-opacity="0.82" stroke-width="1"/>
+    <text x="468.0" y="137.2" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#D8ECFF">C#</text>
+
+    <text x="278" y="171.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#FFC6E0">CREATIVE</text>
+    <rect x="368" y="155" width="76" height="24" rx="12" fill="#FF9BC8" fill-opacity="0.14" stroke="#FF9BC8" stroke-opacity="0.82" stroke-width="1"/>
+    <text x="406.0" y="171.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFD4E8">Cosplay</text>
+    <rect x="452" y="155" width="132" height="24" rx="12" fill="#FF9BC8" fill-opacity="0.14" stroke="#FF9BC8" stroke-opacity="0.82" stroke-width="1"/>
+    <text x="518.0" y="171.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFD4E8">Cos Photography</text>
+
+    <!-- MESSAGE 2 (25:02) -->
+    <use href="#ava" transform="translate(226,226)"/>
+    <text x="256" y="224" class="sans" font-size="14.5" font-weight="800" fill="#FFC6E0">Miyuki</text>
+    <text x="316" y="224" class="mono" font-size="11.5" fill="#DFC3EB">Today at 25:02</text>
+    <text x="256" y="246" class="sans" font-size="13.5" fill="#FFF3F8">obligatory oshi corner, ehe :P</text>
+
+    <!-- Compact Embed 2 -->
+    <rect x="256" y="258" width="554" height="80" rx="12" fill="#FFFFFF" fill-opacity="0.065" stroke="#7E3E94"/>
+    <rect x="262" y="265" width="3.5" height="66" rx="1.75" fill="#FF5FA2"/>
+    <text x="278" y="285.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#FFE3F0">OSHI</text>
+    <rect x="368" y="269" width="134" height="24" rx="12" fill="#FF5FA2" fill-opacity="0.28" stroke="#FF5FA2" stroke-opacity="0.82" stroke-width="1"/>
+    <g transform="translate(384,284.2) scale(0.42)"><use href="#heart" fill="#FF5FA2"/></g>
+    <text x="395" y="285.2" class="sans" font-size="12" font-weight="700" fill="#FFF3F8">Akiyama Mizuki</text>
+    <rect x="510" y="269" width="156" height="24" rx="12" fill="#C9A7FF" fill-opacity="0.14" stroke="#C9A7FF" stroke-opacity="0.82" stroke-width="1"/>
+    <text x="588.0" y="285.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#ECE0FF">25-ji, Nightcord de.</text>
+
+    <text x="278" y="319.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#C7E4FF">VOICES</text>
+    <rect x="368" y="303" width="86" height="24" rx="12" fill="#8FC7FF" fill-opacity="0.14" stroke="#8FC7FF" stroke-opacity="0.82" stroke-width="1"/>
+    <text x="411.0" y="319.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#D8ECFF">VOCALOID</text>
+    <rect x="462" y="303" width="102" height="24" rx="12" fill="#FF9BC8" fill-opacity="0.14" stroke="#FF9BC8" stroke-opacity="0.82" stroke-width="1"/>
+    <text x="513.0" y="319.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFD4E8">Kasane Teto</text>
+    <rect x="572" y="303" width="58" height="24" rx="12" fill="#FF9BC8" fill-opacity="0.14" stroke="#FF9BC8" stroke-opacity="0.82" stroke-width="1"/>
+    <text x="601.0" y="319.2" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#FFD4E8">KAFU</text>
+
+    <!-- MESSAGE 3 (25:03) — High-contrast Mizuena Callout -->
+    <use href="#ava" transform="translate(226,374)"/>
+    <text x="256" y="372" class="sans" font-size="14.5" font-weight="800" fill="#FFC6E0">Miyuki</text>
+    <text x="316" y="372" class="mono" font-size="11.5" fill="#DFC3EB">Today at 25:03</text>
+
+    <!-- Deep plum pill with bright gradient border so butterfly & text pop cleanly -->
+    <rect x="256" y="384" width="212" height="36" rx="18" fill="#200A2E" stroke="url(#mizuenaStroke)" stroke-width="2"/>
+    <g transform="translate(279,401) rotate(-10) scale(0.46)"><use href="#bfly"/></g>
+    <text x="303" y="407" class="sans" font-size="15" font-weight="800" fill="#FFF3F8">みずえな is REAL!!</text>
+    <g transform="translate(488,405) rotate(8) scale(0.72)"><use href="#heart" fill="#FF5FA2"/></g>
+    <g transform="translate(512,398) scale(0.55)"><use href="#spark" fill="#FFE3F0"/></g>
+
+    <!-- Reactions -->
+    <rect x="256" y="426" width="58" height="22" rx="11" fill="#FF9BC8" fill-opacity="0.15" stroke="#FF9BC8" stroke-opacity="0.8"/>
+    <g transform="translate(272,440) scale(0.46)"><use href="#heart" fill="#FF9BC8"/></g>
+    <text x="286" y="441" class="mono" font-size="11.5" font-weight="700" fill="#FFD4E8">25</text>
+
+    <rect x="322" y="426" width="58" height="22" rx="11" fill="#C9A7FF" fill-opacity="0.15" stroke="#C9A7FF" stroke-opacity="0.8"/>
+    <g transform="translate(338,437) scale(0.27)"><use href="#bfly"/></g>
+    <text x="352" y="441" class="mono" font-size="11.5" font-weight="700" fill="#ECE0FF">00</text>
+
+    <!-- Honest read-only channel notice (no false chat input box) -->
+    <rect x="206" y="458" width="612" height="26" rx="9" fill="#FFFFFF" fill-opacity="0.05" stroke="#6E3585" stroke-opacity="0.7"/>
+    <g transform="translate(223,471)" fill="none" stroke="#C9A7FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-4.5" y="-1" width="9" height="6.5" rx="1.5"/>
+      <path d="M-2.5,-1 V-3.5 A2.5,2.5 0 0,1 2.5,-3.5 V-1"/>
+    </g>
+    <text x="236" y="475" class="mono" font-size="11" fill="#DFC3EB">Read-only channel · say hi via the links below</text>
+  </g>
+  <rect x="1.5" y="1.5" width="837" height="493" rx="18" fill="none" stroke="#7E3E94" stroke-width="2"/>
 </svg>
