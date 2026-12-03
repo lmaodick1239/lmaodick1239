@@ -114,7 +114,7 @@
     <text x="48" y="140" class="sans" font-size="36" font-weight="700" fill="url(#titleGrad)">Hi, I'm Miyuki / mizuki</text>
 
     <!-- JP Greeting -->
-    <text x="48" y="172" class="sans" font-size="15" font-weight="500" fill="#F5C2E7" fill-opacity="0.92">はいとも、みゆきです！瑞希だよ〜</text>
+    <text x="48" y="172" class="sans" font-size="15" font-weight="500" fill="#F5C2E7" fill-opacity="0.92">はいとも、ミユキです！</text>
 
     <!-- Tagline -->
     <text x="48" y="202" class="mono" font-size="12.5" fill="#BFAAC9">coding  ·  cosplay  ·  photography  ·  PJSK</text>
