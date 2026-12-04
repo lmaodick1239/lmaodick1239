@@ -99,7 +99,7 @@
     <use href="#ava" transform="translate(32,290) scale(0.62)"/>
     <circle cx="40" cy="298" r="3.5" fill="#FF5FA2" stroke="#1A0826" stroke-width="1.5"/>
     <text x="51" y="288" class="sans" font-size="12.5" font-weight="700" fill="#FFF3F8">Miyuki</text>
-    <text x="51" y="301.5" class="mono" font-size="10.5" fill="#DFC3EB">in call · live</text>
+    <text x="51" y="301.5" class="mono" font-size="10.5" fill="#DFC3EB">Listening to ロウ..</text>
 
     <!-- Sidebar bottom emblem
     <g transform="translate(93,430) scale(0.75)"><use href="#bfly"/></g>
