@@ -20,7 +20,7 @@
       <path d="M-6,-4 L-1,0 L-6,4"/>
       <path d="M1,4 H7"/>
     </g>
-    <text x="52" y="34" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#C7E4FF">CODE WORKSTATION · @LMAODICK1239</text>
+    <text x="52" y="34" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#C7E4FF">CODE WORKSTATION</text>
     <text x="28" y="64" class="sans" font-size="18.5" font-weight="800" fill="#FFF3F8">Writing code at 25:00</text>
     <text x="28" y="92" class="mono" font-size="12" fill="#DFC3EB"><tspan fill="#C9A7FF">nightcord</tspan>.<tspan fill="#8FC7FF">commit</tspan>(<tspan fill="#FF9BC8">"late-night tinkering"</tspan>, stack=[<tspan fill="#FFD0E6">"Python"</tspan>, <tspan fill="#FFD0E6">"C#"</tspan>])</text>
 

@@ -22,8 +22,8 @@
       <circle cx="-5.5" cy="6" r="2.5" fill="#FF9BC8"/>
       <circle cx="3.5" cy="4" r="2.5" fill="#FF9BC8"/>
     </g>
-    <text x="50" y="36.5" class="mono" font-size="12" font-weight="700" letter-spacing="1.4" fill="#FFC6E0">25:00 ARCADE LOG · RHYTHM GAMES</text>
-    <text x="812" y="36" text-anchor="end" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#DFC3EB">FOR THE VIBES &amp; CHARTS</text>
+    <text x="50" y="36.5" class="mono" font-size="12" font-weight="700" letter-spacing="1.4" fill="#FFC6E0">GAMING AT 25:00</text>
+    <!-- <text x="812" y="36" text-anchor="end" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#DFC3EB">FOR THE VIBES &amp; CHARTS</text> -->
 
     <!-- Panel 1: Project SEKAI (x: 26..278, w: 252) -->
     <rect x="26" y="54" width="252" height="118" rx="14" fill="#FFFFFF" fill-opacity="0.065" stroke="#FF5FA2" stroke-opacity="0.65" stroke-width="1.2"/>
