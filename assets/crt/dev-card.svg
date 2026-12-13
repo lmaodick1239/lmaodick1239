@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="118" viewBox="0 0 840 118" role="img" aria-label="Code workstation for @lmaodick1239. Primary: Python. Tinkering: C#.">
+  <title>Code workstation for @lmaodick1239. Primary: Python. Tinkering: C#.</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#10091c"/>
+      <stop offset=".52" stop-color="#24102f"/>
+      <stop offset="1" stop-color="#411638"/>
+    </linearGradient>
+    <linearGradient id="neon" x2="1" y2="0">
+      <stop stop-color="#ff5ca8"/>
+      <stop offset=".5" stop-color="#bca3ff"/>
+      <stop offset="1" stop-color="#62e9f2"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5H4" stroke="#fff" stroke-opacity=".055"/>
+    </pattern>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#62e9f2" stroke-opacity=".08" stroke-width=".7"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="2" y="2" width="836" height="114" rx="13"/>
+    </clipPath>
+    <style>.m{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.s{font-family:system-ui,'Noto Sans CJK JP','Noto Sans CJK HK',sans-serif}.pixel{shape-rendering:crispEdges}</style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="840" height="118" fill="url(#bg)"/>
+    <rect width="840" height="118" fill="url(#grid)"/>
+    <rect width="840" height="118" fill="url(#scan)"/>
+    <text x="28" y="30" class="m" font-size="11" font-weight="700" fill="#62e9f2">TERMINAL / @lmaodick1239</text>
+    <text x="28" y="61" class="s" font-size="18" font-weight="800" fill="#fff3fc">Writing code at 25:00</text>
+    <text x="28" y="88" class="m" font-size="12" font-weight="500" fill="#ffd8ed">nightcord.commit("late-night tinkering", stack=["Python", "C#"])</text>
+    <rect x="556" y="21" width="122" height="76" rx="7" fill="#170e22" stroke="#62e9f2"/>
+    <rect x="568" y="34" width="7" height="7" fill="#62e9f2"/>
+    <text x="583" y="42" class="m" font-size="9" font-weight="700" fill="#62e9f2">PRIMARY</text>
+    <text x="571" y="76" class="s" font-size="18" font-weight="800" fill="#fff3fc">Python</text>
+    <rect x="690" y="21" width="122" height="76" rx="7" fill="#170e22" stroke="#bca3ff"/>
+    <rect x="702" y="34" width="7" height="7" fill="#bca3ff"/>
+    <text x="717" y="42" class="m" font-size="9" font-weight="700" fill="#bca3ff">TINKERING</text>
+    <text x="705" y="76" class="s" font-size="18" font-weight="800" fill="#fff3fc">C#</text>
+  </g>
+  <rect x="1.5" y="1.5" width="837" height="115" rx="13" fill="none" stroke="url(#neon)" stroke-opacity=".8" stroke-width="2"/>
+</svg>

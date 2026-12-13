@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="196" viewBox="0 0 840 196" role="img" aria-label="Rhythm games: Project SEKAI main game, 25-ji Nightcord de.; maimai DX occasional arcade; CHUNITHM occasional arcade.">
+  <title>Rhythm games: Project SEKAI main game, 25-ji Nightcord de.; maimai DX occasional arcade; CHUNITHM occasional arcade.</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#10091c"/>
+      <stop offset=".52" stop-color="#24102f"/>
+      <stop offset="1" stop-color="#411638"/>
+    </linearGradient>
+    <linearGradient id="neon" x2="1" y2="0">
+      <stop stop-color="#ff5ca8"/>
+      <stop offset=".5" stop-color="#bca3ff"/>
+      <stop offset="1" stop-color="#62e9f2"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5H4" stroke="#fff" stroke-opacity=".055"/>
+    </pattern>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#62e9f2" stroke-opacity=".08" stroke-width=".7"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="2" y="2" width="836" height="192" rx="14"/>
+    </clipPath>
+    <style>.m{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.s{font-family:system-ui,'Noto Sans CJK JP','Noto Sans CJK HK',sans-serif}.pixel{shape-rendering:crispEdges}</style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="840" height="196" fill="url(#bg)"/>
+    <rect width="840" height="196" fill="url(#grid)"/>
+    <rect width="840" height="196" fill="url(#scan)"/>
+    <text x="30" y="34" class="m" font-size="12" font-weight="700" fill="#ffd8ed">ARCADE CABINET / RHYTHM GAMES</text>
+    <rect x="24" y="52" width="252" height="120" rx="8" fill="#170f21" stroke="#ff5ca8" stroke-width="1.5"/>
+    <rect x="36" y="63" width="9" height="9" fill="#ff5ca8"/>
+    <circle cx="248" cy="79" r="20" fill="none" stroke="#ff5ca8" stroke-width="2"/>
+    <path d="M238 79h20M248 69v20" stroke="#ff5ca8" stroke-width="2"/>
+    <text x="54" y="78" class="m" font-size="10" font-weight="700" fill="#ff5ca8">MAIN GAME</text>
+    <text x="40" y="112" class="s" font-size="17" font-weight="800" fill="#fff3fc">Project SEKAI</text>
+    <text x="40" y="137" class="s" font-size="11" font-weight="500" fill="#cbb8d8">Main game · 25-ji Nightcord de.</text>
+    <text x="40" y="158" class="m" font-size="9" font-weight="700" fill="#ff5ca8">♪  COLORFUL STAGE!</text>
+    <rect x="290" y="52" width="252" height="120" rx="8" fill="#170f21" stroke="#62e9f2" stroke-width="1.5"/>
+    <rect x="302" y="63" width="9" height="9" fill="#62e9f2"/>
+    <circle cx="514" cy="79" r="20" fill="none" stroke="#62e9f2" stroke-width="2"/>
+    <path d="M504 79h20M514 69v20" stroke="#62e9f2" stroke-width="2"/>
+    <text x="320" y="78" class="m" font-size="10" font-weight="700" fill="#62e9f2">OCCASIONAL</text>
+    <text x="306" y="112" class="s" font-size="17" font-weight="800" fill="#fff3fc">maimai DX</text>
+    <text x="306" y="137" class="s" font-size="11" font-weight="500" fill="#cbb8d8">Occasional arcade</text>
+    <text x="306" y="158" class="m" font-size="9" font-weight="700" fill="#62e9f2">♪  TAP / SLIDE / SPIN</text>
+    <rect x="556" y="52" width="252" height="120" rx="8" fill="#170f21" stroke="#bca3ff" stroke-width="1.5"/>
+    <rect x="568" y="63" width="9" height="9" fill="#bca3ff"/>
+    <circle cx="780" cy="79" r="20" fill="none" stroke="#bca3ff" stroke-width="2"/>
+    <path d="M770 79h20M780 69v20" stroke="#bca3ff" stroke-width="2"/>
+    <text x="586" y="78" class="m" font-size="10" font-weight="700" fill="#bca3ff">OCCASIONAL</text>
+    <text x="572" y="112" class="s" font-size="17" font-weight="800" fill="#fff3fc">CHUNITHM</text>
+    <text x="572" y="137" class="s" font-size="11" font-weight="500" fill="#cbb8d8">Occasional arcade</text>
+    <text x="572" y="158" class="m" font-size="9" font-weight="700" fill="#bca3ff">♪  SLIDERS / AIR NOTES</text>
+  </g>
+  <rect x="1.5" y="1.5" width="837" height="193" rx="14" fill="none" stroke="url(#neon)" stroke-opacity=".8" stroke-width="2"/>
+</svg>

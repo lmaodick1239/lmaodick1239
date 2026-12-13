@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Hi, I'm Miyuki, also called mizuki or Ed (she/they). 25:00 Nightcord de. Code, cosplay, photography, and rhythm games." width="100%" />
+<img src="./assets/album/banner.svg" alt="Hi, I'm Miyuki, also called mizuki or Ed (she/they). 25:00 Nightcord de. Code, cosplay, photography, and rhythm games." width="100%" />
 
 <img src="./assets/nightcord-status.svg" alt="Status: online in Empty SEKAI. INFP; English, Cantonese, Mandarin; active at 25:00 HKT. On repeat: ジェヘナ by wotaku, Bad Apple!! feat.SEKAI by Alstroemeria Records, Machine Love by Jamie Paige, アイディスマイル by とあ, ロウワー by ぬゆり." width="100%" />
 
@@ -8,7 +8,7 @@
 
 <img src="./assets/arcade-card.svg" alt="Rhythm games: Project SEKAI (main game, 25-ji Nightcord de.), maimai DX (occasional arcade), CHUNITHM (occasional arcade)." width="100%" />
 
-<img src="./assets/dev-card.svg" alt="Code workstation for @lmaodick1239. Primary: Python. Tinkering: C#." width="100%" />
+<img src="./assets/album/dev-card.svg" alt="Code workstation for @lmaodick1239. Primary: Python. Tinkering: C#." width="100%" />
 
 <p align="center">
   <a href="https://github.com/lmaodick1239">
@@ -28,6 +28,6 @@
   <a href="https://www.instagram.com/lmaodeick"><img src="./assets/link-ig-life.svg" alt="Instagram, life: @lmaodeick" width="268" /></a>
 </p>
 
-<img src="./assets/footer.svg" alt="可愛就是正義 · see you at 25:00 · 25時、ナイトコードで。" width="100%" />
+<img src="./assets/album/footer.svg" alt="可愛就是正義 · see you at 25:00 · 25時、ナイトコードで。" width="100%" />
 
 </div>

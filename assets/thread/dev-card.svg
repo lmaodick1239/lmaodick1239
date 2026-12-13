@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="134" viewBox="0 0 840 134" role="img" aria-label="Code workstation for @lmaodick1239. Primary: Python. Tinkering: C#.">
+<title>Code workstation for @lmaodick1239. Primary: Python. Tinkering: C#.</title>
+<defs>
+</defs>
+<rect x="0" y="0" width="840" height="134" rx="0" fill="#fff6f8"/>
+<path d="M782 -3C770 70 883 136 657 117S50 133 68 82S160 103 75 95Q41 96 44 138" fill="none" stroke="#c73470" stroke-width="3" stroke-linejoin="round" />
+<path d="M782 -3C770 70 883 136 657 117S50 133 68 82S160 103 75 95Q41 96 44 138" fill="none" stroke="#ffa6cb" stroke-width="1.4" stroke-linejoin="round" />
+<g transform="translate(76 88) rotate(-9) scale(0.52)" >
+<path d="M0 0Q-14 46 -53 42L-42 51L-49 62Q-5 54 4 2" fill="#db427e" />
+<path d="M0 0C-65 -63 -64 -29 -59 -4S-36 18 0 5Z" fill="#fb8ab8" stroke="#a52d60" stroke-width="2" stroke-linejoin="round" />
+<path d="M-4 2Q-66 -21 -54 1Q-46 15 -4 2" fill="#a42d63" />
+<path d="M-55 -22Q-53 -36 -18 -10" fill="none" stroke="#ffdbe9" stroke-width="3" stroke-linejoin="round" />
+<g transform="scale(-1 1)" >
+<path d="M0 0Q-14 46 -53 42L-42 51L-49 62Q-5 54 4 2" fill="#db427e" />
+<path d="M0 0C-65 -63 -64 -29 -59 -4S-36 18 0 5Z" fill="#fb8ab8" stroke="#a52d60" stroke-width="2" stroke-linejoin="round" />
+<path d="M-4 2Q-66 -21 -54 1Q-46 15 -4 2" fill="#a42d63" />
+<path d="M-55 -22Q-53 -36 -18 -10" fill="none" stroke="#ffdbe9" stroke-width="3" stroke-linejoin="round" />
+</g>
+<rect x="-8" y="-9" width="16" height="19" rx="5" fill="#ff91ba" stroke="#a13260" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<text x="135" y="51" font-family="Courier New,monospace" font-size="13" font-weight="700" font-style="normal" letter-spacing="1.8" text-anchor="start" fill="#a13260">@lmaodick1239</text>
+<text x="133" y="88" font-family="Georgia,Times New Roman,serif" font-size="27" font-weight="700" font-style="italic" letter-spacing="0" text-anchor="start" fill="#38263f">Writing code at 25:00</text>
+<text x="479" y="51" font-family="Courier New,monospace" font-size="13" font-weight="700" font-style="normal" letter-spacing="1.8" text-anchor="start" fill="#a13260">PRIMARY</text>
+<text x="479" y="88" font-family="Georgia,Times New Roman,serif" font-size="26" font-weight="700" font-style="italic" letter-spacing="0" text-anchor="start" fill="#38263f">Python</text>
+<text x="636" y="51" font-family="Courier New,monospace" font-size="13" font-weight="700" font-style="normal" letter-spacing="1.8" text-anchor="start" fill="#a13260">TINKERING</text>
+<text x="636" y="88" font-family="Georgia,Times New Roman,serif" font-size="26" font-weight="700" font-style="italic" letter-spacing="0" text-anchor="start" fill="#38263f">C#</text>
+</svg>

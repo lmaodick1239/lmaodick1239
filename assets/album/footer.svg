@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="125" viewBox="0 0 840 125" role="img" aria-label="可愛就是正義 · see you at 25:00 · 25時、ナイトコードで。">
+  <style>
+    text {font-family:Arial,"Liberation Sans","Noto Sans CJK JP","Hiragino Sans",sans-serif}
+    .mono {font-family:"Courier New",Consolas,"Liberation Mono",monospace;font-weight:700}
+    .serif {font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:bold}
+  </style>
+  <defs>
+    <path id="star" d="M0-19C1-4 3-2 14 0 3 2 1 4 0 19 -1 4-3 2-14 0-3-2-1-4 0-19Z"/>
+  <pattern id="plaid" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+    <path d="M12 0V56M0 12H56" fill="none" stroke="#c5b2fc" stroke-width="15" opacity=".09"/>
+    <path d="M24 0V56M0 24H56M43 0V56M0 43H56" stroke="#ff97bd" opacity=".17"/>
+    </pattern>
+  <linearGradient id="silk" x2=".2" y2="1">
+  <stop stop-color="#ffced6"/>
+  <stop offset=".5" stop-color="#ff7daa"/>
+  <stop offset=".82" stop-color="#ee4d83"/>
+  <stop offset="1" stop-color="#ffb0c7"/>
+  </linearGradient>
+    <g id="loop" stroke="#69254b" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M-2 5Q-26 52-78 40L-60 31-64 14Q-33 34-6-2Z" fill="url(#silk)"/>
+      <path d="M-2-2Q-68-59-69-30L-66 6Q-62 32-4 6Z" fill="url(#silk)"/>
+      <path d="M-6 4Q-64-15-64 8Q-62 29-6 4Z" fill="#9b2756"/>
+      <path d="M-11-5L-40-20Q-21-6-8 0M-8 4L-41-3Q-28-5-8 1" fill="#c93970" stroke="none"/>
+      <path d="M-57-31Q-43-34-18-12M-61-11L-62-24M-41 33L-23 25" fill="none" stroke="#ffe6e8" stroke-linecap="round" stroke-width="2.5"/>
+    </g>
+    <g id="bow">
+  <use href="#loop"/>
+  <use href="#loop" transform="scale(-1 1)"/>
+  <path d="M-8-7Q-2-13 9-7L8 9Q0 14-9 8Z" stroke="#69254b" stroke-width="1.6" fill="url(#silk)"/>
+  <path d="M-6-5L3-7" stroke="#fff5ef" stroke-width="2"/>
+  </g>
+  </defs>
+  <rect width="840" height="125" fill="#25192f"/>
+  <rect width="840" height="125" fill="url(#plaid)"/>
+  <path d="M-20 76C40-25 132 178 175 46C200-24 65 49 258 64M860 76C800-25 708 178 665 46C640-24 775 49 582 64" fill="none" stroke="url(#silk)" stroke-width="7"/>
+  <use href="#bow" transform="translate(150 61) rotate(-12) scale(.74)"/>
+  <use href="#bow" transform="translate(690 61) rotate(12) scale(.74)"/>
+  <use href="#star" transform="translate(64 26) scale(0.63)" fill="#fff5ef"/>
+  <use href="#star" transform="translate(773 26) scale(0.63)" fill="#fff5ef"/>
+  <use href="#star" transform="translate(268 62) scale(0.65)" fill="#ff97bd"/>
+  <use href="#star" transform="translate(572 62) scale(0.65)" fill="#ff97bd"/>
+  <text x="420" y="28" font-size="15" fill="#ff97bd" class="mono" letter-spacing="5" text-anchor="middle">可愛就是正義</text>
+<text x="420" y="75" font-size="38" fill="#fff5ef" class="serif" text-anchor="middle">see you at 25:00</text>
+<text x="420" y="105" font-size="14" fill="#ff97bd" class="mono" letter-spacing="2" text-anchor="middle">25時、ナイトコードで。</text>
+</svg>

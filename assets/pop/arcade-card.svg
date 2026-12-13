@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" role="img" aria-label="Rhythm games: Project SEKAI (main game, 25-ji Nightcord de.), maimai DX (occasional arcade), CHUNITHM (occasional arcade).">
+<title>Rhythm games: Project SEKAI (main game, 25-ji Nightcord de.), maimai DX (occasional arcade), CHUNITHM (occasional arcade).</title>
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+<circle cx="3" cy="3" r="2" fill="#261640"/>
+<circle cx="9" cy="9" r="2" fill="#261640"/>
+</pattern>
+</defs>
+<rect x="0" y="0" width="840" height="172" rx="0" fill="#fffdf5"/>
+<g transform="" opacity=".21">
+<rect x="0" y="0" width="840" height="172" rx="0" fill="url(#dots)"/>
+</g>
+<g transform="translate(8 14)" >
+<path d="M24 0H280L256 144H0Z" fill="#ffea65" stroke="#261640" stroke-width="4" stroke-linejoin="round" />
+<g transform="translate(38 19)" >
+<path d="M8 0H158l-8 29H0Z" fill="#261640" />
+<text x="79.0" y="20" font-family="Arial,sans-serif" font-size="14" font-weight="700" font-style="normal" letter-spacing="1" text-anchor="middle" fill="#fffdf5">MAIN GAME</text>
+</g>
+<text x="134" y="87" font-family="Arial,sans-serif" font-size="25" font-weight="700" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#261640">Project SEKAI</text>
+<text x="132" y="118" font-family="Arial,sans-serif" font-size="16" font-weight="400" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#261640">25-ji, Nightcord de.</text>
+<g transform="translate(235 34) rotate(9) scale(0.61)" >
+<path d="M0 -27L8 -8L27 -9L13 5L17 24L0 14L-18 24L-13 5L-27 -9L-9 -9Z" fill="#fffdf5" stroke="#261640" stroke-width="3" stroke-linejoin="round" />
+<path d="M-16 -5L-7 -5L-4 -10" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" />
+</g>
+</g>
+<g transform="translate(278 14)" >
+<path d="M24 0H280L256 144H0Z" fill="#80efff" stroke="#261640" stroke-width="4" stroke-linejoin="round" />
+<g transform="translate(38 19)" >
+<path d="M8 0H158l-8 29H0Z" fill="#261640" />
+<text x="79.0" y="20" font-family="Arial,sans-serif" font-size="14" font-weight="700" font-style="normal" letter-spacing="1" text-anchor="middle" fill="#fffdf5">OCCASIONAL</text>
+</g>
+<text x="134" y="87" font-family="Arial,sans-serif" font-size="25" font-weight="700" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#261640">maimai DX</text>
+<text x="132" y="118" font-family="Arial,sans-serif" font-size="16" font-weight="400" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#261640">Tap, slide &amp; spin</text>
+<g transform="translate(235 34) rotate(9) scale(0.61)" >
+<path d="M0 -27L8 -8L27 -9L13 5L17 24L0 14L-18 24L-13 5L-27 -9L-9 -9Z" fill="#fffdf5" stroke="#261640" stroke-width="3" stroke-linejoin="round" />
+<path d="M-16 -5L-7 -5L-4 -10" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" />
+</g>
+</g>
+<g transform="translate(548 14)" >
+<path d="M24 0H280L256 144H0Z" fill="#ff73b0" stroke="#261640" stroke-width="4" stroke-linejoin="round" />
+<g transform="translate(38 19)" >
+<path d="M8 0H158l-8 29H0Z" fill="#261640" />
+<text x="79.0" y="20" font-family="Arial,sans-serif" font-size="14" font-weight="700" font-style="normal" letter-spacing="1" text-anchor="middle" fill="#fffdf5">OCCASIONAL</text>
+</g>
+<text x="134" y="87" font-family="Arial,sans-serif" font-size="25" font-weight="700" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#261640">CHUNITHM</text>
+<text x="132" y="118" font-family="Arial,sans-serif" font-size="16" font-weight="400" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#261640">Sliders &amp; air notes</text>
+<g transform="translate(235 34) rotate(9) scale(0.61)" >
+<path d="M0 -27L8 -8L27 -9L13 5L17 24L0 14L-18 24L-13 5L-27 -9L-9 -9Z" fill="#fffdf5" stroke="#261640" stroke-width="3" stroke-linejoin="round" />
+<path d="M-16 -5L-7 -5L-4 -10" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" />
+</g>
+</g>
+<rect x="2" y="2" width="836" height="168" rx="0" fill="none" stroke="#261640" stroke-width="4" stroke-linejoin="round"/>
+</svg>

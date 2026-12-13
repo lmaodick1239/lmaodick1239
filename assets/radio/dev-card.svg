@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-label="Code workstation for @lmaodick1239. Primary: Python. Tinkering: C#.">
+<title>Code workstation for @lmaodick1239. Primary: Python. Tinkering: C#.</title>
+<defs>
+<linearGradient id="water" x2="0" y2="1">
+<stop offset="0" stop-color="#123e60" stop-opacity="1"/>
+<stop offset="0.55" stop-color="#092440" stop-opacity="1"/>
+<stop offset="1" stop-color="#05162e" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="bubble" cx="46%" cy="48%" r="54%">
+<stop stop-color="#73edfa" stop-opacity="0"/>
+<stop offset=".77" stop-color="#9cc7ff" stop-opacity=".09"/>
+<stop offset=".95" stop-color="#80eeff" stop-opacity=".45"/>
+<stop offset="1" stop-color="#ccfaff" stop-opacity=".75"/>
+</radialGradient>
+</defs>
+<rect x="0" y="0" width="840" height="132" rx="17" fill="url(#water)"/>
+<g transform="" opacity=".37">
+<circle cx="429" cy="24" r="0.75" fill="#a7d7f2"/>
+<circle cx="70" cy="119" r="0.55" fill="#a7d7f2"/>
+<circle cx="49" cy="44" r="0.55" fill="#a7d7f2"/>
+<circle cx="802" cy="127" r="1" fill="#a7d7f2"/>
+<circle cx="32" cy="36" r="0.75" fill="#a7d7f2"/>
+<circle cx="272" cy="30" r="0.75" fill="#a7d7f2"/>
+<circle cx="181" cy="89" r="1" fill="#a7d7f2"/>
+<circle cx="417" cy="36" r="1" fill="#a7d7f2"/>
+<circle cx="684" cy="103" r="0.75" fill="#a7d7f2"/>
+<circle cx="641" cy="107" r="1" fill="#a7d7f2"/>
+<circle cx="807" cy="109" r="1" fill="#a7d7f2"/>
+<circle cx="579" cy="106" r="0.75" fill="#a7d7f2"/>
+<circle cx="398" cy="121" r="1" fill="#a7d7f2"/>
+<circle cx="348" cy="30" r="1" fill="#a7d7f2"/>
+<circle cx="821" cy="13" r="1" fill="#a7d7f2"/>
+<circle cx="48" cy="82" r="0.75" fill="#a7d7f2"/>
+<circle cx="696" cy="72" r="1" fill="#a7d7f2"/>
+<circle cx="99" cy="117" r="1" fill="#a7d7f2"/>
+<circle cx="162" cy="50" r="0.55" fill="#a7d7f2"/>
+<circle cx="300" cy="37" r="0.75" fill="#a7d7f2"/>
+<circle cx="816" cy="21" r="1" fill="#a7d7f2"/>
+<circle cx="50" cy="100" r="0.75" fill="#a7d7f2"/>
+<circle cx="245" cy="104" r="0.55" fill="#a7d7f2"/>
+<circle cx="474" cy="21" r="0.55" fill="#a7d7f2"/>
+<circle cx="610" cy="109" r="1" fill="#a7d7f2"/>
+<circle cx="69" cy="113" r="0.75" fill="#a7d7f2"/>
+<circle cx="360" cy="53" r="0.55" fill="#a7d7f2"/>
+<circle cx="90" cy="96" r="0.75" fill="#a7d7f2"/>
+<circle cx="685" cy="81" r="1" fill="#a7d7f2"/>
+<circle cx="91" cy="39" r="0.75" fill="#a7d7f2"/>
+<circle cx="800" cy="22" r="0.75" fill="#a7d7f2"/>
+<circle cx="662" cy="88" r="1" fill="#a7d7f2"/>
+<circle cx="166" cy="110" r="0.55" fill="#a7d7f2"/>
+<circle cx="150" cy="105" r="0.55" fill="#a7d7f2"/>
+<circle cx="786" cy="81" r="0.55" fill="#a7d7f2"/>
+<circle cx="434" cy="84" r="0.55" fill="#a7d7f2"/>
+<circle cx="797" cy="6" r="0.75" fill="#a7d7f2"/>
+<circle cx="772" cy="87" r="1" fill="#a7d7f2"/>
+<circle cx="400" cy="28" r="1" fill="#a7d7f2"/>
+<circle cx="276" cy="63" r="1" fill="#a7d7f2"/>
+<circle cx="130" cy="101" r="0.55" fill="#a7d7f2"/>
+<circle cx="27" cy="99" r="1" fill="#a7d7f2"/>
+<circle cx="234" cy="19" r="0.55" fill="#a7d7f2"/>
+<circle cx="508" cy="54" r="1" fill="#a7d7f2"/>
+<circle cx="420" cy="14" r="1" fill="#a7d7f2"/>
+<circle cx="692" cy="68" r="0.75" fill="#a7d7f2"/>
+<circle cx="217" cy="102" r="1" fill="#a7d7f2"/>
+<circle cx="739" cy="99" r="0.75" fill="#a7d7f2"/>
+<circle cx="122" cy="126" r="0.75" fill="#a7d7f2"/>
+<circle cx="179" cy="26" r="0.55" fill="#a7d7f2"/>
+<circle cx="743" cy="42" r="1" fill="#a7d7f2"/>
+<circle cx="748" cy="36" r="1" fill="#a7d7f2"/>
+<circle cx="200" cy="73" r="0.55" fill="#a7d7f2"/>
+<circle cx="490" cy="125" r="0.75" fill="#a7d7f2"/>
+<circle cx="524" cy="13" r="1" fill="#a7d7f2"/>
+<circle cx="729" cy="110" r="0.55" fill="#a7d7f2"/>
+<circle cx="105" cy="71" r="0.75" fill="#a7d7f2"/>
+<circle cx="684" cy="88" r="0.55" fill="#a7d7f2"/>
+<circle cx="332" cy="55" r="1" fill="#a7d7f2"/>
+<circle cx="539" cy="72" r="1" fill="#a7d7f2"/>
+<circle cx="504" cy="106" r="0.55" fill="#a7d7f2"/>
+</g>
+<text x="31" y="41" font-family="Courier New,monospace" font-size="13" font-weight="700" font-style="normal" letter-spacing="1.8" text-anchor="start" fill="#6befe7">@lmaodick1239</text>
+<text x="29" y="91" font-family="Arial,sans-serif" font-size="26" font-weight="700" font-style="normal" letter-spacing="0" text-anchor="start" fill="#f0fdff">Writing code at 25:00</text>
+<g transform="translate(349 41) scale(1.8)" >
+<circle cx="0" cy="0" r="10" fill="url(#bubble)"/>
+<path d="M-7 -4Q-5 -8 -1 -8M6 6L4 7" fill="none" stroke="#f0fdff" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="2" cy="-8" r="0.7" fill="#f0fdff"/>
+</g>
+<g transform="translate(379 82) scale(1.0)" >
+<circle cx="0" cy="0" r="10" fill="url(#bubble)"/>
+<path d="M-7 -4Q-5 -8 -1 -8M6 6L4 7" fill="none" stroke="#f0fdff" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="2" cy="-8" r="0.7" fill="#f0fdff"/>
+</g>
+<circle cx="456" cy="65" r="31" fill="#05162e" stroke="#326183" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="456" cy="65" r="24" fill="#0b3355" stroke="#a7d7f2" stroke-width="1" stroke-linejoin="round"/>
+<path d="M456 65l12 -18" fill="none" stroke="#6befe7" stroke-width="4" stroke-linejoin="round" />
+<text x="504" y="56" font-family="Courier New,monospace" font-size="13" font-weight="700" font-style="normal" letter-spacing="1.8" text-anchor="start" fill="#a7d7f2">PRIMARY</text>
+<text x="504" y="86" font-family="Arial,sans-serif" font-size="21" font-weight="700" font-style="normal" letter-spacing="0" text-anchor="start" fill="#f0fdff">Python</text>
+<circle cx="665" cy="65" r="31" fill="#05162e" stroke="#326183" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="665" cy="65" r="24" fill="#0b3355" stroke="#a7d7f2" stroke-width="1" stroke-linejoin="round"/>
+<path d="M665 65l-12 -18" fill="none" stroke="#ffb6d9" stroke-width="4" stroke-linejoin="round" />
+<text x="713" y="56" font-family="Courier New,monospace" font-size="13" font-weight="700" font-style="normal" letter-spacing="1.8" text-anchor="start" fill="#a7d7f2">TINKERING</text>
+<text x="713" y="86" font-family="Arial,sans-serif" font-size="21" font-weight="700" font-style="normal" letter-spacing="0" text-anchor="start" fill="#f0fdff">C#</text>
+</svg>

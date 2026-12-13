@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="68" viewBox="0 0 268 68" role="img" aria-label="Instagram, life: @lmaodeick">
+<title>Instagram, life: @lmaodeick</title>
+<defs>
+<linearGradient id="water" x2="0" y2="1">
+<stop offset="0" stop-color="#123e60" stop-opacity="1"/>
+<stop offset="0.55" stop-color="#092440" stop-opacity="1"/>
+<stop offset="1" stop-color="#05162e" stop-opacity="1"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="268" height="68" rx="17" fill="url(#water)"/>
+<g transform="" opacity=".37">
+<circle cx="196" cy="34" r="1" fill="#a7d7f2"/>
+<circle cx="198" cy="57" r="1" fill="#a7d7f2"/>
+<circle cx="35" cy="43" r="1" fill="#a7d7f2"/>
+<circle cx="69" cy="32" r="0.75" fill="#a7d7f2"/>
+<circle cx="74" cy="51" r="1" fill="#a7d7f2"/>
+<circle cx="91" cy="33" r="1" fill="#a7d7f2"/>
+<circle cx="99" cy="15" r="1" fill="#a7d7f2"/>
+<circle cx="173" cy="54" r="0.55" fill="#a7d7f2"/>
+<circle cx="17" cy="39" r="1" fill="#a7d7f2"/>
+<circle cx="130" cy="11" r="0.75" fill="#a7d7f2"/>
+</g>
+<circle cx="29" cy="34" r="15" fill="#05162e" stroke="#a7d7f2" stroke-width="1" stroke-linejoin="round"/>
+<path d="M23 40L35 28M24 28H35V39" fill="none" stroke="#a7d7f2" stroke-width="2" stroke-linejoin="round" />
+<text x="57" y="26" font-family="Courier New,monospace" font-size="13" font-weight="700" font-style="normal" letter-spacing="1.8" text-anchor="start" fill="#a7d7f2">IG / LIFE</text>
+<text x="57" y="49" font-family="Arial,sans-serif" font-size="16" font-weight="700" font-style="normal" letter-spacing="0" text-anchor="start" fill="#f0fdff">@lmaodeick</text>
+</svg>

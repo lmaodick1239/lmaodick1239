@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="162" viewBox="0 0 840 162" role="img" aria-label="Rhythm games: Project SEKAI (main game, 25-ji Nightcord de.), maimai DX (occasional arcade), CHUNITHM (occasional arcade).">
+  <style>
+    text {font-family:Arial,"Liberation Sans","Noto Sans CJK JP","Hiragino Sans",sans-serif}
+    .mono {font-family:"Courier New",Consolas,"Liberation Mono",monospace;font-weight:700}
+    .serif {font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:bold}
+  </style>
+  <defs>
+    <path id="star" d="M0-19C1-4 3-2 14 0 3 2 1 4 0 19 -1 4-3 2-14 0-3-2-1-4 0-19Z"/>
+  <path id="stub" d="M0 0H206A8 8 0 0 0 222 0H272V71A10 10 0 0 0 272 91V162H222A8 8 0 0 0 206 162H0V91A10 10 0 0 0 0 71Z"/>
+    <g id="serial">
+  <path d="M214 12V150" fill="none" stroke="#25192f" stroke-dasharray="3 4"/>
+    <path d="M240 22V140" stroke="#25192f" stroke-width="22" stroke-dasharray="1 2 1 1 4 2 3 2 1 2 1 1 5 2 1 2 3 2 2 1 2 1"/>
+  </g>
+  </defs>
+  <g transform="translate(0 0)">
+  <use href="#stub" fill="#ff97bd"/>
+  <use href="#serial"/>
+    <g fill="#25192f" transform="translate(180 31)">
+  <use href="#star" transform="scale(.9)"/>
+  <use href="#star" transform="translate(13 -11) scale(.34)"/>
+  </g>
+    <text x="21" y="35" font-size="13" fill="#25192f" class="mono" letter-spacing="1.4" >MAIN GAME</text>
+
+    <path d="M21 53H195" stroke="#25192f" stroke-width="1.5"/>
+    <text x="20" y="86" font-size="27" fill="#25192f" class="serif">Project SEKAI</text>
+<text x="21" y="113" font-size="15" fill="#25192f">Colorful Stage!</text>
+<text x="21" y="135" font-size="15" fill="#25192f">25-ji, Nightcord de.</text>
+
+  </g>
+  <g transform="translate(284 0)">
+  <use href="#stub" fill="#c5b2fc"/>
+  <use href="#serial"/>
+    <g fill="#25192f" transform="translate(180 31)">
+  <circle r="11" fill="none" stroke="#25192f" stroke-width="2"/>
+  <circle transform="rotate(0)" cy="-15" r="2"/>
+  <circle transform="rotate(45)" cy="-15" r="2"/>
+  <circle transform="rotate(90)" cy="-15" r="2"/>
+  <circle transform="rotate(135)" cy="-15" r="2"/>
+  <circle transform="rotate(180)" cy="-15" r="2"/>
+  <circle transform="rotate(225)" cy="-15" r="2"/>
+  <circle transform="rotate(270)" cy="-15" r="2"/>
+  <circle transform="rotate(315)" cy="-15" r="2"/>
+  </g>
+    <text x="21" y="35" font-size="13" fill="#25192f" class="mono" letter-spacing="1.4" >ARCADE / OCC.</text>
+
+    <path d="M21 53H195" stroke="#25192f" stroke-width="1.5"/>
+    <text x="20" y="86" font-size="27" fill="#25192f" class="serif">maimai DX</text>
+<text x="21" y="113" font-size="15" fill="#25192f">washing machine cab</text>
+<text x="21" y="135" font-size="15" fill="#25192f">tap, slide &amp; spin</text>
+
+  </g>
+  <g transform="translate(568 0)">
+  <use href="#stub" fill="#fff5ef"/>
+  <use href="#serial"/>
+    <g fill="#25192f" transform="translate(180 31)">
+  <path d="M-13 1L0-12L13 1M-8 5L0-3L8 5" stroke="#25192f" fill="none" stroke-width="3"/>
+  <path d="M-14 12H14" stroke="#25192f" stroke-width="6" stroke-dasharray="5 2"/>
+  </g>
+    <text x="21" y="35" font-size="13" fill="#25192f" class="mono" letter-spacing="1.4" >ARCADE / OCC.</text>
+
+    <path d="M21 53H195" stroke="#25192f" stroke-width="1.5"/>
+    <text x="20" y="86" font-size="27" fill="#25192f" class="serif">CHUNITHM</text>
+<text x="21" y="113" font-size="15" fill="#25192f">ground sliders</text>
+<text x="21" y="135" font-size="15" fill="#25192f">&amp; air notes</text>
+
+  </g>
+</svg>

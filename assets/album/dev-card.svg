@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" role="img" aria-label="Code workstation for @lmaodick1239. Primary: Python. Tinkering: C#.">
+  <style>
+    text {font-family:Arial,"Liberation Sans","Noto Sans CJK JP","Hiragino Sans",sans-serif}
+    .mono {font-family:"Courier New",Consolas,"Liberation Mono",monospace;font-weight:700}
+    .serif {font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:bold}
+  </style>
+  <defs>
+    <path id="star" d="M0-19C1-4 3-2 14 0 3 2 1 4 0 19 -1 4-3 2-14 0-3-2-1-4 0-19Z"/>
+  <path id="heart" d="M0-4C-7-16-21-5 0 10 21-5 7-16 0-4Z"/>
+  <pattern id="plaid" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+    <path d="M12 0V56M0 12H56" fill="none" stroke="#c5b2fc" stroke-width="15" opacity=".09"/>
+    <path d="M24 0V56M0 24H56M43 0V56M0 43H56" stroke="#ff97bd" opacity=".17"/>
+    </pattern>
+  </defs>
+  <rect width="840" height="128" fill="#25192f"/>
+  <path d="M592 0H840V128H552Z" fill="url(#plaid)"/>
+  <path d="M478 133C515 72 608 165 640 85S551 38 613 84S716 74 728 90" stroke="#ff97bd" fill="none" stroke-width="3"/>
+  <g transform="translate(750 64) rotate(21)" stroke="#181321" stroke-width="3">
+    <path d="M-44 10C-58-70 58-70 44 10" fill="none" stroke="#c5b2fc" stroke-width="13"/>
+    <path d="M-44 10C-58-70 58-70 44 10" fill="none" stroke="#fff5ef" stroke-width="2"/>
+    <rect x="-58" y="-5" width="29" height="45" rx="12" fill="#ff97bd"/>
+  <rect x="29" y="-5" width="29" height="45" rx="12" fill="#ff97bd"/>
+    <path d="M-36 2V32M36 2V32" stroke-width="7" stroke-linecap="round"/>
+    <use href="#heart" transform="translate(-48 17) scale(.67)" fill="#fff5ef" stroke="none"/>
+  <use href="#heart" transform="translate(48 17) scale(.67)" fill="#fff5ef" stroke="none"/>
+  </g>
+  <use href="#star" transform="translate(672 41) scale(1)" fill="#fff5ef"/>
+  <use href="#star" transform="translate(814 90) scale(0.7)" fill="#c5b2fc"/>
+  <text x="29" y="33" font-size="14" fill="#ff97bd" class="mono" letter-spacing="1" >@lmaodick1239  /  CODE LAB</text>
+
+  <text x="26" y="85" font-size="31" fill="#fff5ef" class="serif">Writing code at 25:00</text>
+
+  <path d="M345 28V100" stroke="#c5b2fc" stroke-dasharray="3 4"/>
+  <text x="378" y="51" font-size="16" fill="#c5b2fc" class="mono" letter-spacing="1" >primary</text>
+<text x="378" y="84" font-size="16" fill="#c5b2fc" class="mono" letter-spacing="1" >tinkering</text>
+<text x="494" y="51" font-size="19" fill="#fff5ef" font-weight="700" >Python</text>
+<text x="494" y="84" font-size="19" fill="#fff5ef" font-weight="700" >C#</text>
+</svg>

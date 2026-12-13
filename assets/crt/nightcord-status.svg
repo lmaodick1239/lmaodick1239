@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-label="Status online in Empty SEKAI; INFP; English, Cantonese, Mandarin; active at 25:00 HKT. Playlist: ジェヘナ by wotaku, Bad Apple!! feat.SEKAI by Alstroemeria Records, Machine Love by Jamie Paige, アイディスマイル by とあ, ロウワー by ぬゆり.">
+  <title>Status online in Empty SEKAI; INFP; English, Cantonese, Mandarin; active at 25:00 HKT. Playlist: ジェヘナ by wotaku, Bad Apple!! feat.SEKAI by Alstroemeria Records, Machine Love by Jamie Paige, アイディスマイル by とあ, ロウワー by ぬゆり.</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#10091c"/>
+      <stop offset=".52" stop-color="#24102f"/>
+      <stop offset="1" stop-color="#411638"/>
+    </linearGradient>
+    <linearGradient id="neon" x2="1" y2="0">
+      <stop stop-color="#ff5ca8"/>
+      <stop offset=".5" stop-color="#bca3ff"/>
+      <stop offset="1" stop-color="#62e9f2"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.5H4" stroke="#fff" stroke-opacity=".055"/>
+    </pattern>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#62e9f2" stroke-opacity=".08" stroke-width=".7"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="2" y="2" width="836" height="236" rx="14"/>
+    </clipPath>
+    <style>.m{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.s{font-family:system-ui,'Noto Sans CJK JP','Noto Sans CJK HK',sans-serif}.pixel{shape-rendering:crispEdges}</style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="840" height="240" fill="url(#bg)"/>
+    <rect width="840" height="240" fill="url(#grid)"/>
+    <rect width="840" height="240" fill="url(#scan)"/>
+    <rect x="20" y="18" width="302" height="204" rx="10" fill="#100b1b" stroke="#805081"/>
+    <rect x="337" y="18" width="483" height="204" rx="10" fill="#100b1b" stroke="#805081"/>
+    <text x="38" y="43" class="m" font-size="12" font-weight="700" fill="#ff5ca8">● ONLINE / EMPTY SEKAI</text>
+    <text x="38" y="75" class="s" font-size="19" font-weight="750" fill="#fff3fc">Nightcord call · Miyuki</text>
+    <text x="38" y="98" class="s" font-size="12" font-weight="500" fill="#cbb8d8">coding, shooting cos photos, &amp; procrastinating</text>
+    <text x="38" y="127" class="m" font-size="10" font-weight="700" fill="#bca3ff">MBTI</text>
+    <text x="128" y="127" class="s" font-size="13" font-weight="500" fill="#fff3fc">INFP</text>
+    <text x="38" y="153" class="m" font-size="10" font-weight="700" fill="#62e9f2">LANG</text>
+    <text x="128" y="153" class="s" font-size="13" font-weight="500" fill="#fff3fc">EN · 廣東話 · 普通話</text>
+    <text x="38" y="179" class="m" font-size="10" font-weight="700" fill="#ff5ca8">HOURS</text>
+    <text x="128" y="179" class="s" font-size="13" font-weight="500" fill="#fff3fc">Active at 25:00 (HKT)</text>
+    <text x="359" y="43" class="m" font-size="12" font-weight="700" fill="#62e9f2">ON REPEAT / 25:00 PLAYLIST</text>
+    <rect x="355" y="54" width="447" height="26" rx="4" fill="#25142e" stroke="#623a69"/>
+    <rect x="355" y="54" width="4" height="26" fill="#ff5ca8"/>
+    <text x="369" y="72" class="s" font-size="12" font-weight="600" fill="#fff3fc">ジェヘナ</text>
+    <text x="790" y="72" class="s" font-size="10" font-weight="500" fill="#cbb8d8" text-anchor="end">wotaku</text>
+    <rect x="355" y="85" width="447" height="26" rx="4" fill="#25142e" stroke="#623a69"/>
+    <rect x="355" y="85" width="4" height="26" fill="#62e9f2"/>
+    <text x="369" y="103" class="s" font-size="12" font-weight="600" fill="#fff3fc">Bad Apple!! feat.SEKAI</text>
+    <text x="790" y="103" class="s" font-size="10" font-weight="500" fill="#cbb8d8" text-anchor="end">Alstroemeria Records</text>
+    <rect x="355" y="116" width="447" height="26" rx="4" fill="#25142e" stroke="#623a69"/>
+    <rect x="355" y="116" width="4" height="26" fill="#bca3ff"/>
+    <text x="369" y="134" class="s" font-size="12" font-weight="600" fill="#fff3fc">Machine Love</text>
+    <text x="790" y="134" class="s" font-size="10" font-weight="500" fill="#cbb8d8" text-anchor="end">Jamie Paige</text>
+    <rect x="355" y="147" width="447" height="26" rx="4" fill="#25142e" stroke="#623a69"/>
+    <rect x="355" y="147" width="4" height="26" fill="#ff5ca8"/>
+    <text x="369" y="165" class="s" font-size="12" font-weight="600" fill="#fff3fc">アイディスマイル</text>
+    <text x="790" y="165" class="s" font-size="10" font-weight="500" fill="#cbb8d8" text-anchor="end">とあ</text>
+    <rect x="355" y="178" width="447" height="26" rx="4" fill="#25142e" stroke="#623a69"/>
+    <rect x="355" y="178" width="4" height="26" fill="#62e9f2"/>
+    <text x="369" y="196" class="s" font-size="12" font-weight="600" fill="#fff3fc">ロウワー</text>
+    <text x="790" y="196" class="s" font-size="10" font-weight="500" fill="#cbb8d8" text-anchor="end">ぬゆり</text>
+  </g>
+  <rect x="1.5" y="1.5" width="837" height="237" rx="14" fill="none" stroke="url(#neon)" stroke-opacity=".8" stroke-width="2"/>
+</svg>

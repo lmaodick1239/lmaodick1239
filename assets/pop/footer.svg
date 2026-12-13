@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-label="可愛就是正義 · see you at 25:00 · 25時、ナイトコードで。">
+<title>可愛就是正義 · see you at 25:00 · 25時、ナイトコードで。</title>
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+<circle cx="3" cy="3" r="2" fill="#261640"/>
+<circle cx="9" cy="9" r="2" fill="#261640"/>
+</pattern>
+</defs>
+<rect x="0" y="0" width="840" height="150" rx="0" fill="#ffea65"/>
+<g transform="" opacity=".21">
+<rect x="0" y="0" width="840" height="150" rx="0" fill="url(#dots)"/>
+</g>
+<path d="M0 0H214L151 150H0ZM840 0H626L690 150H840Z" fill="#c59cff" stroke="#261640" stroke-width="4" stroke-linejoin="round" />
+<g transform="translate(216 16) rotate(-1 204.0 57.0)" >
+<rect x="5" y="5" width="408" height="114" rx="55" fill="#261640"/>
+<rect x="0" y="0" width="408" height="114" rx="55" fill="#fffdf5" stroke="#261640" stroke-width="3" stroke-linejoin="round"/>
+<text x="204" y="30" font-family="Arial,sans-serif" font-size="16" font-weight="700" font-style="normal" letter-spacing="3" text-anchor="middle" fill="#261640">可愛就是正義</text>
+<text x="204" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#261640">see you at 25:00</text>
+<text x="204" y="98" font-family="Arial,sans-serif" font-size="15" font-weight="700" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#261640">25時、ナイトコードで。</text>
+</g>
+<g transform="translate(86 74) rotate(-11) scale(1.46)" >
+<path d="M0 -27L8 -8L27 -9L13 5L17 24L0 14L-18 24L-13 5L-27 -9L-9 -9Z" fill="#80efff" stroke="#261640" stroke-width="3" stroke-linejoin="round" />
+<path d="M-16 -5L-7 -5L-4 -10" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" />
+</g>
+<g transform="translate(133 44) rotate(12) scale(0.91)" >
+<path d="M0 22C-53 -12 -14 -34 0 -13C15 -34 50 -12 0 22Z" fill="#fd3182" stroke="#261640" stroke-width="3" stroke-linejoin="round" />
+<path d="M-18 -6Q-17 -13 -10 -13" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" />
+</g>
+<g transform="translate(136 112) rotate(8) scale(0.58)" >
+<path d="M0 -27L8 -8L27 -9L13 5L17 24L0 14L-18 24L-13 5L-27 -9L-9 -9Z" fill="#ff73b0" stroke="#261640" stroke-width="3" stroke-linejoin="round" />
+<path d="M-16 -5L-7 -5L-4 -10" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" />
+</g>
+<g transform="translate(734 74) rotate(-11) scale(1.46)" >
+<path d="M0 -27L8 -8L27 -9L13 5L17 24L0 14L-18 24L-13 5L-27 -9L-9 -9Z" fill="#80efff" stroke="#261640" stroke-width="3" stroke-linejoin="round" />
+<path d="M-16 -5L-7 -5L-4 -10" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" />
+</g>
+<g transform="translate(781 44) rotate(12) scale(0.91)" >
+<path d="M0 22C-53 -12 -14 -34 0 -13C15 -34 50 -12 0 22Z" fill="#fd3182" stroke="#261640" stroke-width="3" stroke-linejoin="round" />
+<path d="M-18 -6Q-17 -13 -10 -13" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" />
+</g>
+<g transform="translate(784 112) rotate(8) scale(0.58)" >
+<path d="M0 -27L8 -8L27 -9L13 5L17 24L0 14L-18 24L-13 5L-27 -9L-9 -9Z" fill="#ff73b0" stroke="#261640" stroke-width="3" stroke-linejoin="round" />
+<path d="M-16 -5L-7 -5L-4 -10" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" />
+</g>
+<rect x="2" y="2" width="836" height="146" rx="0" fill="none" stroke="#261640" stroke-width="4" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="244" viewBox="0 0 840 244" role="img" aria-label="Status: online in Empty SEKAI. INFP; English, Cantonese, Mandarin; active at 25:00 HKT. On repeat: ジェヘナ by wotaku, Bad Apple!! feat.SEKAI by Alstroemeria Records, Machine Love by Jamie Paige, アイディスマイル by とあ, ロウワー by ぬゆり.">
+  <style>
+    text {font-family:Arial,"Liberation Sans","Noto Sans CJK JP","Hiragino Sans",sans-serif}
+    .mono {font-family:"Courier New",Consolas,"Liberation Mono",monospace;font-weight:700}
+    .serif {font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:bold}
+    @keyframes spin { to { transform:rotate(360deg) } }
+    @media (prefers-reduced-motion:no-preference) { .turn { animation: spin 28s linear infinite } }
+  </style>
+  <defs>
+    <pattern id="plaid" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+    <path d="M12 0V56M0 12H56" fill="none" stroke="#c5b2fc" stroke-width="15" opacity=".09"/>
+    <path d="M24 0V56M0 24H56M43 0V56M0 43H56" stroke="#ff97bd" opacity=".17"/>
+    </pattern>
+  <path id="star" d="M0-19C1-4 3-2 14 0 3 2 1 4 0 19 -1 4-3 2-14 0-3-2-1-4 0-19Z"/>
+  <path id="heart" d="M0-4C-7-16-21-5 0 10 21-5 7-16 0-4Z"/>
+  <linearGradient id="cd" x1=".12" y1=".12" x2=".92" y2=".92">
+  <stop stop-color="#e5efef"/>
+  <stop offset=".23" stop-color="#c3bafa"/>
+  <stop offset=".37" stop-color="#ffd8eb"/>
+  <stop offset=".55" stop-color="#fffbdd"/>
+  <stop offset=".68" stop-color="#aedefa"/>
+  <stop offset=".8" stop-color="#f6ccee"/>
+  <stop offset="1" stop-color="#afa1de"/>
+  </linearGradient>
+    <g id="rays">
+  <path d="M0 0L-47-90A102 102 0 0 1-5-102Z" fill="#fffbed" opacity=".68"/>
+  <path d="M0 0L-70-74A102 102 0 0 1-48-90Z" fill="#fc80ba" opacity=".32"/>
+  <path d="M0 0L-87-53A102 102 0 0 1-72-72Z" fill="#87b1fa" opacity=".5"/>
+  <path d="M0 0L0-102A102 102 0 0 1 18-100Z" fill="#65f6ea" opacity=".34"/>
+  </g>
+    <g id="disc">
+  <circle r="105" fill="url(#cd)" stroke="#fff5ef" stroke-width="2"/>
+  <circle r="102" fill="none" stroke="#675886"/>
+  <use href="#rays"/>
+  <use href="#rays" transform="rotate(180)"/>
+      <g fill="none" stroke="#675886" opacity=".45">
+  <circle r="98"/>
+  <circle r="94" stroke-dasharray=".6 2.1" stroke-width="6"/>
+  <circle r="90"/>
+  <circle r="83"/>
+  <circle r="81"/>
+  <circle r="74"/>
+  <circle r="54"/>
+  <circle r="52"/>
+  <circle r="38"/>
+  </g>
+      <circle r="28" fill="#fdf0e6" stroke="#685675"/>
+  <circle r="24" fill="none" stroke="#927894"/>
+  <circle r="15" fill="#25192f" stroke="#f898b4" stroke-width="3"/>
+      <use href="#heart" y="63" transform="rotate(-8)" fill="#453050"/>
+    </g>
+  </defs>
+  <rect width="840" height="244" fill="#25192f"/>
+  <path d="M0 0H393V244H0Z" fill="url(#plaid)"/>
+  <path d="M383 0H840V244H383Z" fill="#fff5ef"/>
+  <path d="M383 0V244" stroke="#ff97bd" stroke-width="7"/>
+  <g transform="translate(9 122) rotate(18)">
+  <g class="turn">
+  <use href="#disc"/>
+  <text x="0" y="-45" font-size="29" fill="#25192f" class="serif" text-anchor="middle">25:00</text>
+</g>
+  </g>
+  <use href="#star" transform="translate(78 35) scale(0.7)" fill="#fff5ef"/>
+  <use href="#star" transform="translate(108 63) scale(1)" fill="#fff5ef"/>
+  <use href="#star" transform="translate(93 194) scale(1.2)" fill="#fff5ef"/>
+  <circle cx="133" cy="35" r="4" fill="#ff97bd"/>
+  <text x="146" y="39" font-size="13" fill="#ff97bd" class="mono" letter-spacing="1" >ONLINE IN EMPTY SEKAI</text>
+
+  <text x="130" y="79" font-size="32" fill="#fff5ef" class="serif">Nightcord call</text>
+
+  <text x="131" y="105" font-size="15" fill="#fff5ef">coding, shooting cos photos,</text>
+<text x="131" y="125" font-size="15" fill="#fff5ef">&amp; procrastinating</text>
+
+  <path d="M131 146H355" stroke="#ff97bd" stroke-dasharray="3 4"/>
+  <text x="131" y="173" font-size="16" fill="#ff97bd" font-weight="700" >INFP</text>
+<text x="183" y="173" font-size="15" fill="#fff5ef">EN · 廣東話 · 普通話</text>
+
+  <text x="131" y="211" font-size="15" fill="#ff97bd" class="mono" letter-spacing="0.5" >Active at 25:00 HKT</text>
+
+  <text x="411" y="44" font-size="34" fill="#25192f" class="serif">On repeat</text>
+<text x="812" y="41" font-size="13" fill="#25192f" class="mono" letter-spacing="1" text-anchor="end">25:00  /  PLAYLIST</text>
+
+  <path d="M412 56H812" stroke="#25192f" stroke-width="2"/>
+  <text x="412" y="83" font-size="14" fill="#a93365" class="mono" letter-spacing="0.5" >01</text>
+<text x="447" y="83" font-size="15" fill="#25192f" font-weight="700" >ジェヘナ</text>
+<text x="812" y="83" font-size="14" fill="#453050" text-anchor="end">wotaku</text>
+<path d="M412 93H812" stroke="#d6bed2" stroke-dasharray="2 3"/>
+  <text x="412" y="117" font-size="14" fill="#a93365" class="mono" letter-spacing="0.5" >02</text>
+<text x="447" y="117" font-size="15" fill="#25192f" font-weight="700" >Bad Apple!! feat.SEKAI</text>
+<text x="812" y="117" font-size="14" fill="#453050" text-anchor="end">Alstroemeria Records</text>
+<path d="M412 127H812" stroke="#d6bed2" stroke-dasharray="2 3"/>
+  <text x="412" y="151" font-size="14" fill="#a93365" class="mono" letter-spacing="0.5" >03</text>
+<text x="447" y="151" font-size="15" fill="#25192f" font-weight="700" >Machine Love</text>
+<text x="812" y="151" font-size="14" fill="#453050" text-anchor="end">Jamie Paige</text>
+<path d="M412 161H812" stroke="#d6bed2" stroke-dasharray="2 3"/>
+  <text x="412" y="185" font-size="14" fill="#a93365" class="mono" letter-spacing="0.5" >04</text>
+<text x="447" y="185" font-size="15" fill="#25192f" font-weight="700" >アイディスマイル</text>
+<text x="812" y="185" font-size="14" fill="#453050" text-anchor="end">とあ</text>
+<path d="M412 195H812" stroke="#d6bed2" stroke-dasharray="2 3"/>
+  <text x="412" y="219" font-size="14" fill="#a93365" class="mono" letter-spacing="0.5" >05</text>
+<text x="447" y="219" font-size="15" fill="#25192f" font-weight="700" >ロウワー</text>
+<text x="812" y="219" font-size="14" fill="#453050" text-anchor="end">ぬゆり</text>
+</svg>

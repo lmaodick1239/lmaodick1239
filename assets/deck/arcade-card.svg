@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-label="Rhythm games: Project SEKAI (main game, 25-ji Nightcord de.), maimai DX (occasional arcade), CHUNITHM (occasional arcade).">
+<title>Rhythm games: Project SEKAI (main game, 25-ji Nightcord de.), maimai DX (occasional arcade), CHUNITHM (occasional arcade).</title>
+<defs>
+<pattern id="felt" width="32" height="50" patternUnits="userSpaceOnUse">
+<rect x="0" y="0" width="32" height="50" rx="0" fill="#430d22"/>
+<path d="M0 0L32 50M32 0L0 50" fill="none" stroke="#5b132b" stroke-width="1" stroke-linejoin="round" />
+<path d="M13 0l3 5 3-5M13 50l3-5 3 5" fill="#77253b" />
+</pattern>
+</defs>
+<rect x="0" y="0" width="840" height="190" rx="0" fill="url(#felt)"/>
+<g transform="translate(24 18) rotate(-3 127 77)" >
+<rect x="0" y="0" width="254" height="154" rx="8" fill="#fff1d8"/>
+<rect x="6" y="6" width="242" height="142" rx="4" fill="none" stroke="#ebc284" stroke-width="1" stroke-linejoin="round"/>
+<g transform="translate(24 24) scale(1.00)" >
+<path d="M0 10C-24 -6 -6 -16 0 -6C6 -16 24 -6 0 10" fill="#a50e35" />
+</g>
+<g transform="translate(230 130) scale(1.00)" >
+<path d="M0 10C-24 -6 -6 -16 0 -6C6 -16 24 -6 0 10" fill="#a50e35" />
+</g>
+<text x="127" y="43" font-family="Courier New,monospace" font-size="12" font-weight="700" font-style="normal" letter-spacing="2" text-anchor="middle" fill="#a50e35">MAIN GAME</text>
+<text x="127" y="83" font-family="Georgia,Times New Roman,serif" font-size="26" font-weight="700" font-style="italic" letter-spacing="0" text-anchor="middle" fill="#a50e35">Project SEKAI</text>
+<text x="127" y="113" font-family="Arial,sans-serif" font-size="15" font-weight="400" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#170d19">25-ji, Nightcord de.</text>
+</g>
+<g transform="translate(293 18) rotate(0 127 77)" >
+<rect x="0" y="0" width="254" height="154" rx="8" fill="#fff1d8"/>
+<rect x="6" y="6" width="242" height="142" rx="4" fill="none" stroke="#ebc284" stroke-width="1" stroke-linejoin="round"/>
+<g transform="translate(24 24) scale(1.00)" >
+<path d="M0 -11C-22 5 -6 11 -1 4L-5 11H5L1 4C6 11 22 5 0 -11" fill="#170d19" />
+</g>
+<g transform="translate(230 130) scale(1.00)" >
+<path d="M0 -11C-22 5 -6 11 -1 4L-5 11H5L1 4C6 11 22 5 0 -11" fill="#170d19" />
+</g>
+<text x="127" y="43" font-family="Courier New,monospace" font-size="12" font-weight="700" font-style="normal" letter-spacing="2" text-anchor="middle" fill="#170d19">OCCASIONAL</text>
+<text x="127" y="83" font-family="Georgia,Times New Roman,serif" font-size="26" font-weight="700" font-style="italic" letter-spacing="0" text-anchor="middle" fill="#170d19">maimai DX</text>
+<text x="127" y="113" font-family="Arial,sans-serif" font-size="15" font-weight="400" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#170d19">Tap, slide &amp; spin</text>
+</g>
+<g transform="translate(562 18) rotate(3 127 77)" >
+<rect x="0" y="0" width="254" height="154" rx="8" fill="#fff1d8"/>
+<rect x="6" y="6" width="242" height="142" rx="4" fill="none" stroke="#ebc284" stroke-width="1" stroke-linejoin="round"/>
+<g transform="translate(24 24) scale(1.00)" >
+<path d="M0 -12L8 0L0 12L-8 0Z" fill="#a50e35" />
+</g>
+<g transform="translate(230 130) scale(1.00)" >
+<path d="M0 -12L8 0L0 12L-8 0Z" fill="#a50e35" />
+</g>
+<text x="127" y="43" font-family="Courier New,monospace" font-size="12" font-weight="700" font-style="normal" letter-spacing="2" text-anchor="middle" fill="#a50e35">OCCASIONAL</text>
+<text x="127" y="83" font-family="Georgia,Times New Roman,serif" font-size="26" font-weight="700" font-style="italic" letter-spacing="0" text-anchor="middle" fill="#a50e35">CHUNITHM</text>
+<text x="127" y="113" font-family="Arial,sans-serif" font-size="15" font-weight="400" font-style="normal" letter-spacing="0" text-anchor="middle" fill="#170d19">Sliders &amp; air notes</text>
+</g>
+</svg>
